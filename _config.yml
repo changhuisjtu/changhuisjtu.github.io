@@ -1,7 +1,7 @@
 title: "Changhui Wu"
 description: "Marine science undergraduate at Shanghai Jiao Tong University studying computational imaging and biomedical optics."
-url: "https://seanlmax.github.io"
-baseurl: "/changhuisjtu"
+url: "https://changhuisjtu.github.io"
+baseurl: ""
 lang: en
 markdown: kramdown
 author:

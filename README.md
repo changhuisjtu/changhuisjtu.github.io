@@ -1,6 +1,6 @@
 # Changhui Wu 学术主页
 
-正式地址为 <https://seanlmax.github.io/changhuisjtu/>。本站沿用 [SeanLmax 主页](https://github.com/SeanLmax/seanlmax.github.io) 使用的 AcademicPages / Minimal Mistakes 页眉、作者侧栏和文章布局，按单页学术主页调整。模板的 MIT 许可见 [LICENSE](LICENSE)。
+正式地址为 <https://changhuisjtu.github.io/>。本站沿用 [SeanLmax 主页](https://github.com/SeanLmax/seanlmax.github.io) 使用的 AcademicPages / Minimal Mistakes 页眉、作者侧栏和文章布局，按单页学术主页调整。模板的 MIT 许可见 [LICENSE](LICENSE)。
 
 ## 日常更新
 
@@ -10,6 +10,6 @@
 
 ## 预览与发布
 
-本地安装 Jekyll 后，可在仓库目录执行 `jekyll serve --baseurl /changhuisjtu`，打开 <http://localhost:4000/changhuisjtu/>。站内静态资源和下载使用 Jekyll 的 `relative_url` 处理项目子路径。
+本地安装 Jekyll 后，可在仓库目录执行 `jekyll serve`，打开 <http://localhost:4000/>。站内静态资源和下载使用 Jekyll 的 `relative_url` 生成站内路径。
 
-GitHub 仓库的 **Settings → Pages** 使用 **Deploy from a branch → main → / (root)**。提交到 `main` 后，GitHub Pages 会自动重新构建。可在 **Actions** 查看部署进度，并在正式地址验证移动端导航、论文 DOI 和 CV 下载。
+在 GitHub 仓库 `changhuisjtu/changhuisjtu.github.io` 的 **Settings → Pages** 使用 **Deploy from a branch → main → / (root)**。提交到 `main` 后，GitHub Pages 会自动重新构建。可在 **Actions** 查看部署进度，并在正式地址验证移动端导航、论文 DOI 和 CV 下载。
